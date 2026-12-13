@@ -2192,3 +2192,44 @@ body.dark-mode .complete-box .result-output.ending-failure {
     filter: blur(0);
   }
 }
+
+/* ================================
+   모바일 선택표 너비 조정
+   ================================ */
+
+@media (max-width: 600px) {
+
+  #game-screen .table-scroll {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  #game-screen .choice-table {
+    width: 100%;
+    min-width: 0 !important;
+    table-layout: fixed;
+  }
+
+  #game-screen .choice-table th,
+  #game-screen .choice-table td {
+    padding: 8px 3px;
+    font-size: 12px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  #game-screen .choice-table .number {
+    width: 30px;
+  }
+
+  #game-screen .choice-table .check {
+    width: 38px;
+  }
+
+  #game-screen .choice-table .explorer-check {
+    width: 34px;
+    min-width: 0;
+  }
+
+}
