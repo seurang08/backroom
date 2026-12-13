@@ -3504,7 +3504,7 @@ function createChoiceTable(groupPlayers, choices) {
     const numberHeader = document.createElement("th");
 
     numberHeader.className = "number";
-    numberHeader.textContent = "NO.";
+    numberHeader.textContent = "";
 
     headerRow.appendChild(numberHeader);
 
