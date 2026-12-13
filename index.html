@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BACKROOMS // EXPLORATION SYSTEM</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js?v=12" defer></script>
+</head>
+
+<body>
+    <div class="ambient-grid"></div>
+
+    <main class="app">
+
+        <!-- 상단 시스템 헤더 -->
+        <header class="system-header">
+            <div class="system-brand">
+                <span class="brand-mark">B</span>
+
+                <div>
+                    <p class="brand-name">BACKROOMS</p>
+                    <p class="brand-subtitle">EXPLORATION DIVISION</p>
+                </div>
+            </div>
+
+            <div class="system-status">
+                <span class="status-light"></span>
+                <span>SYSTEM ONLINE</span>
+            </div>
+        </header>
+
+
+        <!-- 시작 화면 -->
+        <section id="start-screen" class="screen">
+
+            <div class="title-area">
+                <p class="eyebrow">RESTRICTED ACCESS</p>
+
+                <h1>BACKROOMS</h1>
+
+                <p class="title-caption">
+                    EXPLORATION RECORD SYSTEM
+                </p>
+
+                <div class="title-line"></div>
+            </div>
+
+
+            <div class="box start-box">
+
+                <div class="section-index">
+                    01 / PREPARATION
+                </div>
+
+                <div class="box-heading">
+                    <h2>탐사대 구성</h2>
+                    <p>탐사에 참여할 인원을 등록하세요.</p>
+                </div>
+
+                <label for="player-count">
+                    탐사자 수
+                </label>
+
+                <select id="player-count">
+                    <option value="2">2명</option>
+                    <option value="3">3명</option>
+                    <option value="4">4명</option>
+                </select>
+
+                <div id="name-inputs"></div>
+
+                <button id="start-button" class="button">
+                    <span>탐사 시작</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+                <p class="security-note">
+                    <span>NOTICE</span>
+                    등록된 탐사자 정보는 탐사 기록에 사용됩니다.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- 탐사 화면 -->
+        <section id="game-screen" class="screen hidden">
+
+            <header class="stage-header">
+
+                <div class="section-index">
+                    EXPLORATION / ACTIVE SESSION
+                </div>
+
+                <p id="stage-number" class="eyebrow"></p>
+
+                <h2 id="stage-title"></h2>
+
+                <p id="stage-description"></p>
+
+                <div class="header-divider"></div>
+
+            </header>
+
+            <div id="explorer-groups"></div>
+
+
+            <div class="bottom-area">
+
+                <div class="progress-label">
+                    <span class="status-light"></span>
+                    <span>EXPLORATION STATUS</span>
+                </div>
+
+                <p id="selection-status"></p>
+
+                <button id="continue-button" class="button" disabled>
+                    <span>선택 완료</span>
+                    <span class="button-arrow">→</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 결과 화면 -->
+        <section id="result-screen" class="screen hidden">
+
+            <header class="stage-header">
+
+                <div class="section-index">
+                    EXPLORATION / REPORT
+                </div>
+
+                <p class="eyebrow">FIELD REPORT</p>
+
+                <h2>탐사 결과</h2>
+
+                <p id="result-stage"></p>
+
+                <div class="header-divider"></div>
+
+            </header>
+
+            <div id="result-content"></div>
+
+            <button id="result-continue-button" class="button">
+                <span>다음 단계</span>
+                <span class="button-arrow">→</span>
+            </button>
+
+        </section>
+
+
+        <!-- 탐사 종료 및 최종 보고서 화면 -->
+        <section id="complete-screen" class="screen hidden">
+
+            <div class="title-area">
+
+                <p class="eyebrow">
+                    EXPLORATION / TERMINATED
+                </p>
+
+                <h1>BACKROOMS</h1>
+
+                <p class="title-caption">
+                    SESSION CLOSED
+                </p>
+
+                <div class="title-line"></div>
+
+            </div>
+
+
+            <div class="box complete-box">
+
+                <div class="section-index">
+                    FINAL REPORT
+                </div>
+
+                <h2>탐사 종료</h2>
+
+                <p class="complete-description">
+                    모든 탐사자의 최종 탐사 기록이 확인되었습니다.
+                </p>
+
+                <!-- 탐사자별 최종 엔딩 기록 -->
+                <div id="ending-content"></div>
+
+                <div class="complete-stamp">
+                    SESSION COMPLETE
+                </div>
+
+                <button id="restart-button" class="button">
+                    <span>처음으로</span>
+                    <span class="button-arrow">↻</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 하단 정보 -->
+        <footer class="system-footer">
+            <span>BACKROOMS EXPLORATION DIVISION</span>
+            <span>INTERNAL USE ONLY</span>
+        </footer>
+
+    </main>
+</body>
+</html>
+
+<div class="credit-line">
+    <div class="maker-credit">
+        made by <span>seurang08</span>
+    </div>
+
+    <div class="source-credit">
+        <p>inspired by <span>The Death Game Report</span></p>
+        <p>inspired by <span>44th Period : Survival Class</span></p>
+        <p>inspired by <span>MOMO's Backrooms Escape Log</span></p>
+    </div>
+</div>
